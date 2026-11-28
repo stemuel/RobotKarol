@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2 · Karol steuern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-modus="code"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Kapitel 2</span>
+    <h1>Karol steuern: erst von Hand, dann mit Programm</h1>
+    <p class="lead">Karol ist ein Roboter, der in einer Welt aus Feldern lebt. Er kann laufen, sich drehen und Ziegel hinlegen. Was er tun soll, sagst du ihm mit <strong>Anweisungen</strong>.</p>
+
+    <div class="box goal"><strong>Dein Ziel:</strong> Du kennst die Himmelsrichtungen in Karols Welt, kannst Karol von Hand steuern und schreibst dein erstes Programm.</div>
+
+    <h2>1. Karols Welt</h2>
+    <div class="welten">
+      <figure><svg class="welt" data-welt="5x4" data-karol="0,0,S" aria-label="Leere Welt, 5 Felder breit und 4 Felder lang. Karol steht hinten links und schaut nach vorne (Süden)."></svg>
+        <figcaption>Startfeld hinten links, Blick nach Süden</figcaption></figure>
+    </div>
+    <ul>
+      <li>Die Welt besteht aus <strong>Feldern</strong>. Am Rand sind <strong>Wände</strong> – da kommt Karol nicht durch.</li>
+      <li>Der gelbe Pfeil vor Karol zeigt seine <strong>Blickrichtung</strong>. Norden ist hinten, Süden vorne, Osten rechts, Westen links.</li>
+      <li>Nach <span class="ui">Welt leeren</span> steht Karol immer hinten links und schaut nach <strong>Süden</strong>.</li>
+    </ul>
+    <div class="q"><label for="r1">Karol schaut nach Süden und dreht sich einmal nach links. Wohin schaut er jetzt?
+      <select id="r1" data-answer="Osten"><option value="">– wählen –</option><option>Norden</option><option>Osten</option><option>Süden</option><option>Westen</option></select></label>
+      <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+    <details class="tip"><summary>Links oder rechts? So klappt es</summary><div>Stell dich selbst hin und schau in Karols Richtung. Wenn Karol nach vorne (Süden) schaut, ist <em>seine</em> linke Hand auf der rechten Seite des Bildschirms. Karol dreht sich immer aus <strong>seiner</strong> Sicht.</div></details>
+
+    <h2>2. Karol von Hand steuern</h2>
+    <p>Benutze das Steuerkreuz rechts unten: <strong>↑</strong> Schritt, <strong>←</strong> LinksDrehen, <strong>→</strong> RechtsDrehen. Mit <strong>H</strong> legt Karol einen Ziegel vor sich hin, mit <strong>A</strong> hebt er ihn wieder auf.</p>
+    <ul class="steps">
+      <li><input type="checkbox" id="a1" data-key="a1"><span><label for="a1">Klicke auf <span class="ui">Welt leeren</span>. Steuere Karol dann in die Ecke <strong>vorne rechts</strong>.</label></span></li>
+      <li><input type="checkbox" id="a2" data-key="a2"><span><label for="a2">Lauf mit Karol gegen eine Wand. Was steht unter der Welt?</label></span></li>
+      <li><input type="checkbox" id="a3" data-key="a3"><span><label for="a3">Lege mit <strong>H</strong> einen Ziegel vor Karol und gehe mit <strong>↑</strong> darauf. Karol kann auf einen Ziegel steigen!</label></span></li>
+      <li><input type="checkbox" id="a4" data-key="a4"><span><label for="a4">Gehe wieder herunter, drehe Karol um und lege <strong>zwei</strong> Ziegel übereinander. Versuche, hinaufzusteigen.</label></span></li>
+    </ul>
+    <div class="q"><label for="r2">Wie viele Ziegel hoch kann Karol höchstens auf einmal steigen?
+      <input type="number" id="r2" data-answer="1" inputmode="numeric"></label>
+      <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+
+    <h2>3. Dein erstes Programm</h2>
+    <p>Von Hand steuern ist mühsam. Ein <strong>Programm</strong> ist eine Liste von Anweisungen, die Karol nacheinander von oben nach unten ausführt. Das sind die wichtigsten Anweisungen:</p>
+    <table class="vgl">
+      <tr><th>Anweisung</th><th>Was Karol tut</th></tr>
+      <tr><td><code class="k">Schritt</code></td><td>geht ein Feld in Blickrichtung</td></tr>
+      <tr><td><code class="k">LinksDrehen</code></td><td>dreht sich auf der Stelle nach links (90°)</td></tr>
+      <tr><td><code class="k">RechtsDrehen</code></td><td>dreht sich auf der Stelle nach rechts (90°)</td></tr>
+      <tr><td><code class="k">Hinlegen</code></td><td>legt einen Ziegel auf das Feld vor sich</td></tr>
+      <tr><td><code class="k">Aufheben</code></td><td>hebt einen Ziegel vom Feld vor sich auf</td></tr>
+      <tr><td><code class="k">MarkeSetzen</code></td><td>malt eine gelbe Marke auf sein Feld</td></tr>
+    </table>
+    <p>Schreibe dieses Programm links in den Programmierbereich – jede Anweisung in eine eigene Zeile:</p>
+    <pre class="code"><span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">LinksDrehen</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Hinlegen</span></pre>
+    <div class="q"><label for="r3">Überlege <em>vorher</em>: Karol startet hinten links mit Blick nach Süden. Wohin schaut er am Ende?
+      <select id="r3" data-answer="Osten"><option value="">– wählen –</option><option>Norden</option><option>Osten</option><option>Süden</option><option>Westen</option></select></label>
+      <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+    <ul class="steps">
+      <li><input type="checkbox" id="b1" data-key="b1"><span><label for="b1">Klicke auf <span class="ui">Welt leeren</span>, damit Karol auf dem Startfeld steht.</label></span></li>
+      <li><input type="checkbox" id="b2" data-key="b2"><span><label for="b2">Klicke auf <span class="ui">▶ Start</span> und beobachte Karol. Stimmt deine Vorhersage?</label></span></li>
+      <li><input type="checkbox" id="b3" data-key="b3"><span><label for="b3">Klicke noch einmal auf <span class="ui">▶ Start</span>, <em>ohne</em> die Welt zu leeren. Was passiert anders?</label></span></li>
+      <li><input type="checkbox" id="b4" data-key="b4"><span><label for="b4">Ändere das Programm: Karol soll am Ende den Ziegel wieder <strong>aufheben</strong>. Teste es.</label></span></li>
+    </ul>
+    <div class="box warn"><strong>Merke:</strong> Beim Starten bleibt die Welt so, wie sie gerade ist. Klicke vor jedem neuen Test auf <span class="ui">Welt leeren</span>, sonst startet Karol dort, wo er zuletzt aufgehört hat.</div>
+    <details class="tip"><summary>Tipp: Tippfehler?</summary><div>Wenn ein Befehl falsch geschrieben ist, wird der Start-Knopf grau. Unter deinem Code steht dann zum Beispiel: <em>Zeile 1: „Schrit“ ist kein bekannter Befehl</em>. Vergleiche mit dem <strong>Spickzettel</strong>.</div></details>
+
+    <h2>4. Blöcke ausprobieren (für Schnelle)</h2>
+    <p>Klicke oben auf den Schalter neben <strong>Blöcke</strong>. Jetzt siehst du dein Programm als Bausteine. Die Anweisungen sind dieselben:</p>
+    <div class="script"><span class="kb">Schritt <span class="in">1</span></span><span class="kb">Schritt <span class="in">1</span></span><span class="kb">LinksDrehen <span class="in">1</span></span><span class="kb">Schritt <span class="in">1</span></span><span class="kb">Hinlegen <span class="in">1</span></span></div>
+    <p>Schalte danach wieder auf <strong>Karol Code</strong> zurück.</p>
+
+    <div class="pager"><a class="prev" href="1-oberflaeche.html">← Oberfläche</a><a href="3-welt-speichern.html">Weiter: Welt &amp; Speichern →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

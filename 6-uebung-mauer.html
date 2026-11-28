@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 · Übung 4er-Mauer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body data-warn>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-url="https://karol.arrrg.de/#JFEM"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Übung</span>
+      <h1>Übung: 4er-Mauer bauen</h1>
+      <div class="box goal">Karol baut auf dem Startfeld eine Mauer aus <strong>4 Ziegeln übereinander</strong>. Am Ende steht er vor der Mauer und schaut sie an.</div>
+      <div class="welten">
+        <figure><svg class="welt" data-welt="5x4" data-hoehe="4" data-karol="0,0,S" aria-label="Start: leere Welt 5 mal 4, Karol hinten links mit Blick nach Süden"></svg><figcaption>Start</figcaption></figure>
+        <figure><svg class="welt" data-welt="5x4" data-hoehe="4" data-ziegel="0,0,4" data-karol="0,1,N" aria-label="Ziel: hinten links steht ein Turm aus 4 Ziegeln. Karol steht direkt davor und schaut nach Norden auf die Mauer."></svg><figcaption>Ziel</figcaption></figure>
+      </div>
+      <div class="karolcheck"><span class="ic">✓</span><div><strong>Links ist die Aufgabe schon geladen.</strong> Die Welt hat die richtige Größe, die durchsichtigen Ziegel zeigen das Ziel. Wenn dein Programm stimmt, meldet Robot Karol <em>„Gut gemacht!“</em>.</div></div>
+      <ul class="steps">
+        <li><input type="checkbox" id="u1b" data-key="u1b"><span><label for="u1b">Plane zuerst: Fülle das Struktogramm unten aus und prüfe es.</label></span></li>
+        <li><input type="checkbox" id="u1c" data-key="u1c"><span><label for="u1c">Schreibe das Programm links in Robot Karol und klicke auf <span class="ui">▶ Start</span>.</label></span></li>
+        <li><input type="checkbox" id="u1d" data-key="u1d"><span><label for="u1d">Robot Karol zeigt <strong>„Gut gemacht!“</strong>. (Wenn nicht: Fehler suchen, verbessern, nochmal starten.)</label></span></li>
+        <li><input type="checkbox" id="u1e" data-key="u1e"><span><label for="u1e">Klicke rechts unten auf <span class="ui">Struktogramm</span> und vergleiche mit deiner Planung.</label></span></li>
+        <li><input type="checkbox" id="u1f" data-key="u1f"><span><label for="u1f">Speichere dein Programm: im Fenster „Gut gemacht!“ auf <span class="ui">Programmcode speichern</span>. Benenne die Datei in <em>Mauer_DeinName.txt</em> um.</label></span></li>
+        <li><input type="checkbox" id="u1g" data-key="u1g"><span><label for="u1g">Übertrage Struktogramm und Code in dein Heft.</label></span></li>
+      </ul>
+      <h3>Struktogramm</h3>
+      <div class="q">
+        <div class="sg" aria-label="Struktogramm 4er-Mauer zum Ausfüllen">
+          <div class="s"><input type="text" data-key="m1" data-answer="Schritt" aria-label="Zeile 1" autocomplete="off" spellcheck="false"></div>
+          <div class="s"><input type="text" data-key="m2" data-answer="LinksDrehen|RechtsDrehen" data-same="dreh" aria-label="Zeile 2" autocomplete="off" spellcheck="false"></div>
+          <div class="s"><input type="text" data-key="m3" data-answer="LinksDrehen|RechtsDrehen" data-same="dreh" aria-label="Zeile 3" autocomplete="off" spellcheck="false"></div>
+          <div class="loop"><div class="h">wiederhole <input type="text" data-key="m4" data-answer="4" aria-label="Anzahl der Wiederholungen" style="width:50px" autocomplete="off"> mal</div>
+            <div class="body"><div class="s"><input type="text" data-key="m5" data-answer="Hinlegen" aria-label="Anweisung in der Wiederholung" autocomplete="off" spellcheck="false"></div></div></div>
+        </div><br>
+        <button class="check" type="button">Struktogramm prüfen</button><span class="fb" aria-live="polite"></span>
+      </div>
+      <details class="tip"><summary>„Gut gemacht!“ kommt nicht?</summary><div>Schau dir die Welt nach dem Programmlauf genau an: Liegen genau <strong>4</strong> Ziegel auf dem <strong>Startfeld</strong> – und nirgends sonst? Klicke unten links auf <span class="ui">← zurück</span>, verbessere dein Programm und starte erneut.</div></details>
+      <details class="tip"><summary>Tipp 1: Wo muss Karol hin?</summary><div>Karol legt einen Ziegel immer auf das Feld <strong>vor sich</strong>. Die Mauer soll auf dem Startfeld stehen. Also muss Karol zuerst vom Startfeld weg – und sich dann so drehen, dass er zum Startfeld schaut.</div></details>
+      <details class="tip"><summary>Tipp 2: Umdrehen</summary><div>Um sich umzudrehen, dreht Karol sich zweimal in dieselbe Richtung – also zweimal <code class="k">LinksDrehen</code> oder zweimal <code class="k">RechtsDrehen</code>.</div></details>
+      <details class="tip"><summary>Tipp 3: Ziegel stapeln</summary><div>Wenn Karol mehrmals <code class="k">Hinlegen</code> ausführt, ohne sich zu bewegen, landen die Ziegel <strong>übereinander</strong>. Wie oft muss das wiederholt werden?</div></details>
+      <details class="tip"><summary>Für Schnelle</summary><div>Öffne die <a href="https://karol.arrrg.de/spielwiese#CODE" target="karol" rel="noopener">Spielwiese</a> und baue eine zweite 4er-Mauer direkt rechts neben die erste. Kannst du dafür eine Wiederholung in der Wiederholung benutzen?</div></details>
+    
+    <div class="pager"><a class="prev" href="5-wiederholung.html">← Wiederholung</a><a href="7-bis-zur-wand.html">Weiter: Bis zur Wand →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

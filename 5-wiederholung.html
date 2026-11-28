@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 · Wiederholung mit Zähler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body data-warn>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-modus="code"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Kapitel 5</span>
+      <h1>Wiederholung mit Zähler (feste Anzahl)</h1>
+      <h3>Beispiel 2: Karol läuft ein Quadrat 2</h3>
+      <div class="box goal">Die Befehlsfolge <code class="k">Schritt</code> → <code class="k">Schritt</code> → <code class="k">Schritt</code> → <code class="k">LinksDrehen</code> soll <strong>viermal</strong> hintereinander ausgeführt werden. Anstatt die Sequenz viermal hinzuschreiben, kann man dem Computer sagen, dass er sie viermal ausführen soll.</div>
+      <table class="vgl">
+        <tr><th>Befehl in Robot Karol</th><th>Struktogramm-Element</th><th>Beschreibung</th></tr>
+        <tr>
+          <td><pre class="code" style="min-width:0;font-size:14px"><span class="kw">wiederhole 4 mal</span>
+  <span class="cmd">Schritt</span>
+  <span class="cmd">Schritt</span>
+  <span class="cmd">Schritt</span>
+  <span class="cmd">LinksDrehen</span>
+<span class="kw">endewiederhole</span></pre></td>
+          <td><div class="sg"><div class="loop"><div class="h">wiederhole 4 mal</div><div class="body"><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">LinksDrehen</div></div></div></div></td>
+          <td>Anweisungen bzw. Sequenzen werden mehrmals wiederholt. Die <strong>Anzahl</strong> der Wiederholungen steht vorher fest.</td>
+        </tr>
+      </table>
+      <ul class="steps">
+        <li><input type="checkbox" id="s2a" data-key="s2a"><span><label for="s2a">Ändere dein Quadrat-Programm so, dass es eine Wiederholung benutzt. Die Zeilen zwischen <code class="k">wiederhole 4 mal</code> und <code class="k">endewiederhole</code> darfst du einrücken (Leertaste oder <kbd>Tab</kbd>) – das macht es übersichtlicher.</label></span></li>
+        <li><input type="checkbox" id="s2b" data-key="s2b"><span><label for="s2b"><span class="ui">Welt leeren</span>, <span class="ui">▶ Start</span>: Läuft Karol genau dasselbe Quadrat wie vorher?</label></span></li>
+        <li><input type="checkbox" id="s2c" data-key="s2c"><span><label for="s2c">Klicke auf <span class="ui">Struktogramm</span>. Wie sieht die Wiederholung dort aus?</label></span></li>
+        <li><input type="checkbox" id="s2d" data-key="s2d"><span><label for="s2d">Speichere als <em>Quadrat2_DeinName.txt</em>.</label></span></li>
+      </ul>
+      <div class="q">
+        <label>Wie viele Zeilen hatte das Programm in Beispiel 1? <input type="number" data-answer="16" aria-label="Zeilen Beispiel 1" inputmode="numeric"></label>
+        <label>Wie viele Zeilen hat es jetzt mit Wiederholung? <input type="number" data-answer="6" aria-label="Zeilen Beispiel 2" inputmode="numeric"></label>
+        <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+      <div class="q"><label for="q2c">Karol soll das Quadrat <strong>zweimal</strong> hintereinander laufen. Was musst du ändern?
+        <select id="q2c" data-answer="die 4 in eine 8"><option value="">– wählen –</option><option>alles zweimal hinschreiben</option><option>die 4 in eine 8</option><option>die 4 in eine 2</option></select></label>
+        <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+      <details class="tip"><summary>Fehlermeldung bei der Wiederholung?</summary><div>Jede Wiederholung braucht am Ende ein <code class="k">endewiederhole</code> – zusammengeschrieben. Und zwischen <code class="k">wiederhole</code>, der Zahl und <code class="k">mal</code> steht jeweils ein Leerzeichen.</div></details>
+    
+    <div class="pager"><a class="prev" href="4-sequenz.html">← Sequenz</a><a href="6-uebung-mauer.html">Weiter: Übung 4er-Mauer →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

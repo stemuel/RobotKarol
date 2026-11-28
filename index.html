@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmieren mit Robot Karol</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"></header>
+<main class="home">
+  <section class="hero">
+    <div>
+      <span class="kicker">Modul 1.2 · Einführung in die Programmierung</span>
+      <h1>Programmieren mit Robot Karol: vom ersten Schritt bis zum Schwimmbad</h1>
+      <p class="lead">Auf jeder Seite siehst du links Robot Karol Online und rechts deine Arbeitsanweisungen. Arbeite die Kapitel der Reihe nach durch. Hake erledigte Schritte ab – dein Browser merkt sich, wie weit du bist.</p>
+      <div class="box warn"><strong>Ganz wichtig:</strong> Wenn du eine Seite wechselst oder neu lädst, ist dein Programm weg. Speichere es deshalb vorher in Robot Karol über <span class="ui">☰ Menü</span> → <span class="ui">Programm speichern</span>.</div>
+      <div class="box info nur-lokal" hidden><strong>Hinweis:</strong> Du hast den Kurs direkt als Datei geöffnet. Robot Karol erscheint dann nicht links in der Seite, sondern in einem <strong>eigenen Fenster</strong>. Lege die beiden Fenster nebeneinander.</div>
+    </div>
+    <svg class="mini" viewBox="0 0 420 280" role="img" aria-label="Skizze: links Robot Karol mit Programm und Welt, rechts die Anleitung">
+      <rect x="0" y="0" width="420" height="280" rx="14" fill="#1f2440"/>
+      <rect x="10" y="10" width="400" height="18" rx="5" fill="#6b4fd8"/>
+      <rect x="10" y="34" width="255" height="236" rx="6" fill="#fff"/>
+      <rect x="16" y="40" width="104" height="14" rx="4" fill="#f1f0f6"/>
+      <rect x="92" y="41" width="24" height="12" rx="3" fill="#8fd19e"/>
+      <g font-family="Consolas,monospace" font-size="9.5" font-weight="700">
+        <text x="20" y="72" fill="#8b2fc9">wiederhole 4 mal</text>
+        <text x="28" y="86" fill="#3343b5">Schritt</text>
+        <text x="28" y="100" fill="#3343b5">Schritt</text>
+        <text x="28" y="114" fill="#3343b5">Schritt</text>
+        <text x="28" y="128" fill="#3343b5">LinksDrehen</text>
+        <text x="20" y="142" fill="#8b2fc9">endewiederhole</text>
+      </g>
+      <rect x="124" y="34" width="141" height="16" fill="#f6e9a2"/>
+      <g stroke="#3d4fd6" stroke-width="1">
+        <path d="M150 200h96M143 212h96M136 224h96M129 236h96M122 248h96" />
+        <path d="M150 200l-28 48M174 200l-28 48M198 200l-28 48M222 200l-28 48M246 200l-28 48"/>
+        <path d="M150 200v-60M122 248v-60M150 140l-28 48" stroke-dasharray="4 3"/>
+      </g>
+      <g><rect x="184" y="214" width="20" height="10" fill="#b3221c"/><path d="M184 214l6-10h20l-6 10z" fill="#d8322b"/><path d="M204 214l6-10v10l-6 10z" fill="#8e1913"/></g>
+      <g transform="translate(158,224)"><rect x="-5" y="-12" width="4" height="12" fill="#2c4f9e"/><rect x="1" y="-12" width="4" height="12" fill="#2c4f9e"/><rect x="-7" y="-27" width="14" height="16" rx="3" fill="#d8322b"/><circle cy="-33" r="6" fill="#f3c27a"/><path d="M-7 -35a7 7 0 0 1 14 0z" fill="#1f2440"/></g>
+      <rect x="270" y="34" width="6" height="236" fill="#9a96a8"/>
+      <rect x="280" y="34" width="130" height="236" rx="6" fill="#fffefb"/>
+      <rect x="292" y="48" width="90" height="10" rx="5" fill="#1f2440"/>
+      <g fill="#dcd8cc"><rect x="292" y="66" width="104" height="6" rx="3"/><rect x="292" y="78" width="96" height="6" rx="3"/><rect x="292" y="90" width="100" height="6" rx="3"/></g>
+      <rect x="292" y="106" width="104" height="50" rx="6" fill="#efeafe"/>
+      <rect x="292" y="166" width="104" height="30" rx="6" fill="#fff8e6"/>
+      <g fill="#6b4fd8"><rect x="292" y="206" width="22" height="12" rx="4"/><rect x="318" y="206" width="22" height="12" rx="4" fill="#fff" stroke="#dcd8cc"/><rect x="344" y="206" width="22" height="12" rx="4" fill="#fff" stroke="#dcd8cc"/></g>
+      <text x="40" y="262" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#5b6080">Programm</text>
+      <text x="200" y="262" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#5b6080">Welt</text>
+      <text x="318" y="246" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#5b6080">Anleitung</text>
+    </svg>
+  </section>
+
+  <ol class="path">
+    <li><a href="1-oberflaeche.html"><span class="n">1</span><strong>Die Oberfläche</strong><span>Wo ist was? Menü, Programmierbereich, Start, Welt, Struktogramm und Steuerknöpfe.</span></a></li>
+    <li><a href="2-karol-steuern.html"><span class="n">2</span><strong>Karol steuern</strong><span>Blickrichtung, Ziegel und Marken. Karol erst mit Knöpfen, dann mit deinem ersten Programm bewegen.</span></a></li>
+    <li><a href="3-welt-speichern.html"><span class="n">3</span><strong>Welt &amp; Speichern</strong><span>Die Größe der Welt einstellen, Programme speichern und wieder laden, Fehler verstehen.</span></a></li>
+    <li><a href="4-sequenz.html"><span class="n">4</span><strong>Sequenz</strong><span>Anweisungen nacheinander: Karol läuft ein Quadrat. Dazu das erste Struktogramm.</span></a></li>
+    <li><a href="5-wiederholung.html"><span class="n">5</span><strong>Wiederholung</strong><span>Mit „wiederhole … mal“ wird das Quadrat-Programm viel kürzer.</span></a></li>
+    <li class="main"><a href="6-uebung-mauer.html"><span class="n">6</span><strong>Übung 4er-Mauer</strong><span>Plane mit dem Struktogramm, programmiere in Robot Karol – Karol prüft selbst.</span></a></li>
+    <li><a href="7-bis-zur-wand.html"><span class="n">7</span><strong>Bis zur Wand</strong><span>Wiederholung mit Bedingung: „wiederhole solange NichtIstWand“ passt für jede Weltgröße.</span></a></li>
+    <li class="main"><a href="8-uebung-schwimmbad.html"><span class="n">8</span><strong>Übung Schwimmbad</strong><span>Wiederholung in der Wiederholung. Dein Programm muss in zwei Welten funktionieren.</span></a></li>
+    <li class="main"><a href="9-weitere-aufgaben.html"><span class="n">★</span><strong>Weitere Aufgaben</strong><span>16 Aufgaben aus Robot Karol Online zum Üben – mit automatischer Kontrolle.</span></a></li>
+  </ol>
+  <div class="box info" style="margin-top:20px"><strong>Schritt für Schritt:</strong> Die nächste Seite wird erst freigeschaltet, wenn du auf der aktuellen Seite alle Schritte abgehakt und alle Fragen richtig beantwortet hast. Gesperrte Seiten haben ein 🔒. Am Ende jeder erledigten Seite bekommst du einen <strong>Fortschrittscode</strong> – schreib ihn in dein Heft.</div>
+  <div class="box goal" style="margin-top:12px">
+    <strong>Weitermachen, wo du aufgehört hast:</strong> Gib den letzten Fortschrittscode aus deinem Heft ein.
+    <div class="codebox"><input type="text" id="code" placeholder="K4-XXXX" aria-label="Fortschrittscode" autocomplete="off" spellcheck="false" maxlength="10"><button type="button" class="check" id="codeok">Weitermachen</button><span class="fb" id="codemeldung" aria-live="polite"></span></div>
+    <p id="meincode" style="margin:8px 0 0"></p>
+  </div>
+
+  <div class="box info" style="margin-top:28px">
+    <strong>Zu Hause weiterarbeiten?</strong> Robot Karol Online läuft in jedem Browser unter <a href="https://karol.arrrg.de/" target="_blank" rel="noopener">karol.arrrg.de</a>. Klicke dort auf <span class="ui">Spielwiese</span>. Dein gespeichertes Programm lädst du über <span class="ui">☰ Menü</span> → <span class="ui">Programm laden</span>.
+  </div>
+  <p style="margin-top:28px;font-size:14px;color:var(--muted)">Neuer Schüler an diesem Computer? <button type="button" id="reset" class="linkbtn">Fortschritt in diesem Browser zurücksetzen</button></p>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

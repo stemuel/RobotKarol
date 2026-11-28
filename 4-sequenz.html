@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4 · Anweisung und Sequenz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .sg16{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+  .sg16 .sg{min-width:0;width:100%;font-size:14px}
+  .sg16 .sg>.s{padding:3px 10px}
+  @media(max-width:520px){.sg16{grid-template-columns:1fr}}
+  .codebox{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+  @media(max-width:560px){.codebox{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-warn>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-modus="code"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Kapitel 4</span>
+      <h1>Anweisung und Sequenz</h1>
+      <h3>Beispiel 1: Karol läuft ein Quadrat</h3>
+      <div class="box goal">Karol soll ein Quadrat ablaufen – an jeder Seite 3 Schritte – und am Ende wieder auf seinem Startfeld stehen.</div>
+      <div class="welten">
+        <figure><svg class="welt" data-welt="5x5" data-karol="0,0,S" data-pfad="0,0;0,3;3,3;3,0;0,0" aria-label="Welt 5 mal 5. Ein roter Pfad zeigt ein Quadrat mit Seitenlänge 3, das hinten links beginnt und endet."></svg>
+          <figcaption>So läuft Karol</figcaption></figure>
+      </div>
+      <ul class="steps">
+        <li><input type="checkbox" id="s1a" data-key="s1a"><span><label for="s1a">Stelle die Welt auf <strong>Breite 5, Länge 5</strong> (<span class="ui">☰ Menü</span> → <span class="ui">Größe der Welt ändern</span>).</label></span></li>
+        <li><input type="checkbox" id="s1b" data-key="s1b"><span><label for="s1b">Schreibe das Programm unten links in den Programmierbereich.</label></span></li>
+        <li><input type="checkbox" id="s1c" data-key="s1c"><span><label for="s1c"><span class="ui">Welt leeren</span>, dann <span class="ui">▶ Start</span>. Steht Karol am Ende wieder auf dem Startfeld und schaut nach Süden?</label></span></li>
+        <li><input type="checkbox" id="s1d" data-key="s1d"><span><label for="s1d">Klicke auf <span class="ui">Struktogramm</span> und vergleiche mit dem Struktogramm unten.</label></span></li>
+        <li><input type="checkbox" id="s1e" data-key="s1e"><span><label for="s1e">Speichere als <em>Quadrat_DeinName.txt</em>.</label></span></li>
+      </ul>
+      <div class="codebox">
+        <pre class="code"><span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">LinksDrehen</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">LinksDrehen</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">LinksDrehen</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">LinksDrehen</span></pre>
+        <div>
+          <div class="box info" style="margin-top:8px"><strong>Anweisung:</strong> eine einzelne Zeile, die Karol ausführt, z. B. <code class="k">Schritt</code>.</div>
+          <div class="box info"><strong>Sequenz:</strong> mehrere Anweisungen, die <strong>nacheinander</strong> von oben nach unten ausgeführt werden – hier alle 16 Zeilen.</div>
+        </div>
+      </div>
+      <div class="q">
+        <label>Eine einzelne Zeile wie <code class="k">LinksDrehen</code> nennt man
+          <select data-answer="Anweisung" aria-label="Begriff für eine Zeile"><option value="">– wählen –</option><option>Anweisung</option><option>Sequenz</option><option>Wiederholung</option></select></label>
+        <label>Eine Folge von Anweisungen, die nacheinander ausgeführt werden, nennt man
+          <select data-answer="Sequenz" aria-label="Begriff für eine Folge"><option value="">– wählen –</option><option>Anweisung</option><option>Sequenz</option><option>Wiederholung</option></select></label>
+        <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+
+      <h3>Struktogramm</h3>
+      <p>In einem <strong>Struktogramm</strong> plant man ein Programm, bevor man den Code schreibt. Den Ablauf schreibt man auf, ohne sich schon um die genaue Schreibweise zu kümmern.</p>
+      <table class="vgl">
+        <tr><th>Struktogramm-Element</th><th>Beschreibung</th></tr>
+        <tr><td><div class="sg"><div class="s" style="text-align:center">Anweisung</div></div></td><td>Einfache Anweisungen werden in <strong>Rechtecken</strong> dargestellt. Eine Sequenz sind Rechtecke direkt untereinander.</td></tr>
+      </table>
+      <p>Das Struktogramm für das Quadrat (zwei Spalten, damit es auf die Seite passt – eigentlich stehen alle 16 Rechtecke untereinander):</p>
+      <div class="sg16" aria-label="Struktogramm des Quadrats: viermal Schritt, Schritt, Schritt, LinksDrehen">
+        <div class="sg"><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">LinksDrehen</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">LinksDrehen</div></div>
+        <div class="sg"><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">LinksDrehen</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">Schritt</div><div class="s">LinksDrehen</div></div>
+      </div>
+      <details class="tip"><summary>Karol läuft gegen die Wand?</summary><div>Hast du vorher <span class="ui">Welt leeren</span> geklickt? Sonst startet Karol dort, wo er beim letzten Mal stehen geblieben ist. Prüfe auch, ob deine Welt groß genug ist (mindestens 4 × 4).</div></details>
+      <details class="tip"><summary>Für Schnelle</summary><div>Karol soll das Quadrat <strong>rechts herum</strong> laufen. Welche Anweisung musst du ändern? Und wo muss Karol dann starten, damit er nicht gegen die Wand läuft?</div></details>
+    
+    <div class="pager"><a class="prev" href="3-welt-speichern.html">← Welt & Speichern</a><a href="5-wiederholung.html">Weiter: Wiederholung →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

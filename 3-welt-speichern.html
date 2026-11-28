@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 · Welt &amp; Speichern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-modus="code"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Kapitel 3</span>
+    <h1>Welt einstellen, Programme speichern, Fehler finden</h1>
+    <p class="lead">Für die Übungen brauchst du Welten in einer bestimmten Größe. Und deine Programme willst du natürlich behalten.</p>
+
+    <div class="box goal"><strong>Dein Ziel:</strong> Du stellst die Größe der Welt ein, speicherst ein Programm, lädst es wieder und verstehst die Fehlermeldungen.</div>
+
+    <h2>1. Die Größe der Welt ändern</h2>
+    <div class="welten">
+      <figure><svg class="welt" data-welt="5x4" data-karol="0,0,S" aria-label="Welt mit Breite 5 und Länge 4"></svg><figcaption>Breite 5, Länge 4</figcaption></figure>
+    </div>
+    <ul class="steps">
+      <li><input type="checkbox" id="a1" data-key="a1"><span><label for="a1">Öffne das <span class="ui">☰ Menü</span> und klicke auf <span class="ui">Größe der Welt ändern</span>.</label></span></li>
+      <li><input type="checkbox" id="a2" data-key="a2"><span><label for="a2">Trage ein: <strong>Breite 5</strong>, <strong>Länge 4</strong>. Die Höhe bleibt <strong>6</strong>.</label></span></li>
+      <li><input type="checkbox" id="a3" data-key="a3"><span><label for="a3">Nimm das Häkchen bei <em>Inhalt der Welt behalten</em> weg und klicke auf <span class="ui">Welt erstellen</span>.</label></span></li>
+      <li><input type="checkbox" id="a4" data-key="a4"><span><label for="a4">Vergleiche mit dem Bild oben: Sieht deine Welt genauso aus?</label></span></li>
+    </ul>
+    <div class="q"><label for="q1">Wie viele Felder hat diese Welt insgesamt?
+      <input type="number" id="q1" data-answer="20" inputmode="numeric"></label>
+      <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+    <details class="tip"><summary>Breite, Länge, Höhe – was ist was?</summary><div><strong>Breite</strong>: Felder von links nach rechts (Westen → Osten). <strong>Länge</strong>: Felder von hinten nach vorne (Norden → Süden). <strong>Höhe</strong>: wie viele Ziegel man höchstens übereinander stapeln kann.</div></details>
+
+    <h2>2. Ein Programm speichern</h2>
+    <p>Schreibe ein kleines Programm, zum Beispiel:</p>
+    <pre class="code"><span class="cmd">Schritt</span>
+<span class="cmd">Schritt</span>
+<span class="cmd">LinksDrehen</span>
+<span class="cmd">Hinlegen</span></pre>
+    <ul class="steps">
+      <li><input type="checkbox" id="b1" data-key="b1"><span><label for="b1">Teste es mit <span class="ui">▶ Start</span>.</label></span></li>
+      <li><input type="checkbox" id="b2" data-key="b2"><span><label for="b2">Klicke auf <span class="ui">☰ Menü</span> → <span class="ui">Programm speichern</span>. Die Datei heißt <strong>Programm.txt</strong> und landet meist im Ordner <strong>Downloads</strong>.</label></span></li>
+      <li><input type="checkbox" id="b3" data-key="b3"><span><label for="b3">Gib der Datei einen besseren Namen, z. B. <em>Test_DeinName.txt</em>, und lege sie in deinen Ordner.</label></span></li>
+    </ul>
+    <div class="box info"><strong>Gut zu wissen:</strong> Gespeichert wird nur dein <strong>Programm</strong>, nicht die Welt. Die Größe der Welt stellst du beim nächsten Mal wieder ein. Die Datei ist eine einfache Textdatei – du kannst sie auch mit dem Editor öffnen.</div>
+
+    <h2>3. Ein Programm laden</h2>
+    <ul class="steps">
+      <li><input type="checkbox" id="c1" data-key="c1"><span><label for="c1">Lösche dein Programm im Programmierbereich (<kbd>Strg</kbd> + <kbd>A</kbd>, dann <kbd>Entf</kbd>).</label></span></li>
+      <li><input type="checkbox" id="c2" data-key="c2"><span><label for="c2">Klicke auf <span class="ui">☰ Menü</span> → <span class="ui">Programm laden</span> und wähle deine gespeicherte Datei. Ist dein Programm wieder da?</label></span></li>
+    </ul>
+
+    <h2>4. Fehler verstehen</h2>
+    <p>Es gibt zwei Arten von Fehlern:</p>
+    <table class="vgl">
+      <tr><th>Fehler</th><th>Was du siehst</th></tr>
+      <tr><td><strong>Schreibfehler</strong><br><code class="k">Schrit</code></td><td>Der Start-Knopf wird grau, oben steht <em>Programm unvollständig</em>. Unter dem Code steht, in welcher <strong>Zeile</strong> der Fehler ist.</td></tr>
+      <tr><td><strong>Karol kann es nicht</strong><br>z. B. gegen die Wand laufen</td><td>Das Programm startet, aber Karol bleibt stehen. Unter der Welt steht: <em>Aua! Karol ist gegen eine Wand gelaufen.</em></td></tr>
+    </table>
+    <ul class="steps">
+      <li><input type="checkbox" id="d1" data-key="d1"><span><label for="d1">Schreibe absichtlich <code class="k">Schrit</code> (ohne zweites t). Lies die Meldung unter dem Code und verbessere den Fehler.</label></span></li>
+      <li><input type="checkbox" id="d2" data-key="d2"><span><label for="d2">Schreibe ein Programm mit <strong>fünf</strong> <code class="k">Schritt</code> untereinander. Leere die Welt und starte. Was passiert in deiner Welt mit Länge 4?</label></span></li>
+    </ul>
+    <div class="q"><label for="q2">Karol steht auf dem Startfeld und schaut nach Süden. Die Welt ist 4 Felder lang. Wie viele Schritte schafft er, bevor er gegen die Wand läuft?
+      <input type="number" id="q2" data-answer="3" inputmode="numeric"></label>
+      <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+
+    <h2>5. Das Struktogramm anzeigen</h2>
+    <p>Klicke über der Welt auf <span class="ui">Struktogramm</span>. Robot Karol zeichnet dein Programm als Struktogramm. Jede einfache Anweisung steht in einem eigenen Rechteck. Mit <span class="ui">Schließen</span> kommst du zurück zur Welt.</p>
+    <div class="sg" aria-label="Struktogramm des Beispielprogramms">
+      <div class="s">Schritt</div><div class="s">Schritt</div><div class="s">LinksDrehen</div><div class="s">Hinlegen</div>
+    </div>
+    <details class="tip"><summary>Karol ist zu schnell oder zu langsam?</summary><div>Mit dem Regler rechts oben über der Welt stellst du ein, wie viele Schritte pro Sekunde Karol macht. Zum Fehlersuchen ist langsam besser.</div></details>
+
+    <div class="pager"><a class="prev" href="2-karol-steuern.html">← Karol steuern</a><a href="4-sequenz.html">Weiter: Sequenz →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

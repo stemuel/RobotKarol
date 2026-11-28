@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 · Wiederholung mit Bedingung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body data-warn>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-modus="code"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Kapitel 7</span>
+      <h1>Wiederholung mit Anfangsbedingung</h1>
+      <h3>Beispiel 3: Karol läuft bis zur Wand</h3>
+      <div class="box goal">Robot Karol soll bis zur Wand laufen und sich dann nach links drehen – <strong>egal, wie groß die Welt ist</strong>.</div>
+      <div class="welten">
+        <figure><svg class="welt" data-welt="5x4" data-karol="0,3,O" data-pfad="0,0;0,3" aria-label="Welt 5 mal 4. Karol ist vom Startfeld nach vorne bis an die Wand gelaufen und schaut jetzt nach Osten."></svg><figcaption>Welt 5 × 4</figcaption></figure>
+        <figure><svg class="welt" data-welt="5x7" data-karol="0,6,O" data-pfad="0,0;0,6" aria-label="Welt 5 mal 7. Karol ist vom Startfeld nach vorne bis an die Wand gelaufen und schaut jetzt nach Osten."></svg><figcaption>Welt 5 × 7</figcaption></figure>
+      </div>
+      <p>Mit <code class="k">wiederhole … mal</code> musst du vorher wissen, wie viele Schritte es bis zur Wand sind. Bei einer anderen Welt stimmt die Zahl nicht mehr. Besser: Karol prüft vor jedem Schritt, ob eine Wand vor ihm ist.</p>
+      <table class="vgl">
+        <tr><th>Befehl in Robot Karol</th><th>Struktogramm-Element</th><th>Beschreibung</th></tr>
+        <tr>
+          <td><pre class="code" style="min-width:0;font-size:14px"><span class="kw">wiederhole solange</span> <span class="cond">NichtIstWand</span>
+  <span class="cmd">Schritt</span>
+<span class="kw">endewiederhole</span>
+<span class="cmd">LinksDrehen</span></pre></td>
+          <td><div class="sg"><div class="loop"><div class="h">wiederhole solange NichtIstWand</div><div class="body"><div class="s">Schritt</div></div></div><div class="s">LinksDrehen</div></div></td>
+          <td><strong>Solange</strong> Karol nicht an der Wand steht, wird der Befehl <code class="k">Schritt</code> wiederholt. Wenn er dann an der Wand steht, dreht er sich nach links.</td>
+        </tr>
+      </table>
+      <p>Die Bedingung wird <strong>vor</strong> jedem Durchlauf geprüft – deshalb heißt es <em>Anfangs</em>bedingung. So sieht der Ablauf als Diagramm aus:</p>
+      <svg class="flow" viewBox="0 0 560 190" role="img" aria-label="Ablaufdiagramm: Raute NichtIstWand. Bei wahr (w) folgt Schritt, danach zurück zur Raute. Bei falsch (f) geht es weiter zu LinksDrehen.">
+        <defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2440"/></marker></defs>
+        <rect x="2" y="2" width="556" height="186" rx="6" fill="none" stroke="#1f2440" stroke-width="2" stroke-dasharray="9 6"/>
+        <g fill="none" stroke="#1f2440" stroke-width="2">
+          <path d="M20 66h50v26h40" marker-end="url(#fa)"/>
+          <path d="M130 92l60-38 60 38-60 38z" fill="#fff"/>
+          <path d="M250 92h40" marker-end="url(#fa)"/>
+          <rect x="292" y="76" width="110" height="32" fill="#fff"/>
+          <path d="M402 92h30"/>
+          <circle cx="434" cy="92" r="5" fill="#1f2440"/>
+          <path d="M434 87V32H190v18" marker-end="url(#fa)"/>
+          <path d="M190 130v34h314v-40" marker-end="url(#fa)"/>
+          <rect x="456" y="76" width="96" height="46" fill="#fff"/>
+        </g>
+        <g font-family="Nunito,sans-serif" font-size="14" font-weight="700" fill="#1f2440" text-anchor="middle">
+          <text x="190" y="88">NichtIst</text><text x="190" y="104">Wand</text>
+          <text x="347" y="97">Schritt</text>
+          <text x="504" y="104">LinksDrehen</text>
+          <text x="174" y="46">w</text><text x="174" y="152">f</text>
+        </g>
+      </svg>
+      <ul class="steps">
+        <li><input type="checkbox" id="s3a" data-key="s3a"><span><label for="s3a">Stelle die Welt auf <strong>Breite 5, Länge 4</strong>. Schreibe das Programm von oben, leere die Welt und teste.</label></span></li>
+        <li><input type="checkbox" id="s3b" data-key="s3b"><span><label for="s3b">Ändere die Welt auf <strong>Länge 7</strong> und teste <em>dasselbe</em> Programm noch einmal. Musst du etwas ändern?</label></span></li>
+        <li><input type="checkbox" id="s3c" data-key="s3c"><span><label for="s3c">Ändere die Welt auf <strong>Länge 1</strong>. Was macht Karol jetzt? Wie oft wird <code class="k">Schritt</code> ausgeführt?</label></span></li>
+        <li><input type="checkbox" id="s3d" data-key="s3d"><span><label for="s3d">Speichere als <em>BisZurWand_DeinName.txt</em>.</label></span></li>
+      </ul>
+      <div class="q">
+        <label>Welt mit Länge 4: Wie oft führt Karol <code class="k">Schritt</code> aus? <input type="number" data-answer="3" aria-label="Schritte bei Länge 4" inputmode="numeric"></label>
+        <label>Welt mit Länge 7: Wie oft? <input type="number" data-answer="6" aria-label="Schritte bei Länge 7" inputmode="numeric"></label>
+        <label>Welt mit Länge 1: Wie oft? <input type="number" data-answer="0" aria-label="Schritte bei Länge 1" inputmode="numeric"></label>
+        <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+      <div class="q"><label for="q3d">Wann benutzt du <code class="k">wiederhole solange</code> statt <code class="k">wiederhole … mal</code>?
+        <select id="q3d" data-answer="wenn die Anzahl vorher nicht feststeht"><option value="">– wählen –</option><option>wenn die Anzahl vorher feststeht</option><option>wenn die Anzahl vorher nicht feststeht</option><option>immer, das ist kürzer</option></select></label>
+        <button class="check" type="button">Prüfen</button><span class="fb" aria-live="polite"></span></div>
+      <details class="tip"><summary>Welche Bedingungen kennt Karol?</summary><div>Zum Beispiel <code class="k">IstWand</code>, <code class="k">NichtIstWand</code>, <code class="k">IstZiegel</code>, <code class="k">NichtIstZiegel</code>, <code class="k">IstMarke</code>, <code class="k">NichtIstMarke</code>. Alle findest du im <strong>Spickzettel</strong>. Eine Bedingung ist entweder <strong>wahr (w)</strong> oder <strong>falsch (f)</strong>.</div></details>
+    
+    <div class="pager"><a class="prev" href="6-uebung-mauer.html">← Übung 4er-Mauer</a><a href="8-uebung-schwimmbad.html">Weiter: Übung Schwimmbad →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

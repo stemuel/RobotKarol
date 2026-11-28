@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8 · Übung Schwimmbad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body data-warn>
+<header class="top"></header>
+<div class="work">
+  <section class="editor-pane" aria-label="Robot Karol Online" data-url="https://karol.arrrg.de/#SXZX"></section>
+  <div class="divider" aria-hidden="true"></div>
+  <aside class="task-pane"><div class="task-inner">
+    <span class="kicker">Übung</span>
+      <h1>Übung: Schwimmbad bauen</h1>
+      <div class="box goal">Karol baut am Rand der Welt einmal ringsherum eine Mauer aus Ziegeln – das Becken eines Schwimmbads. Am Ende steht er wieder hinten links, oben auf der Mauer.</div>
+      <div class="welten">
+        <figure><svg class="welt" data-welt="5x8" data-hoehe="2" data-karol="0,0,S" aria-label="Start: leere Welt 5 mal 8, Karol hinten links mit Blick nach Süden"></svg><figcaption>Start</figcaption></figure>
+        <figure><svg class="welt" data-welt="5x8" data-hoehe="2" data-ziegel="0,0,1;1,0,1;2,0,1;3,0,1;4,0,1;0,1,1;4,1,1;0,2,1;4,2,1;0,3,1;4,3,1;0,4,1;4,4,1;0,5,1;4,5,1;0,6,1;4,6,1;0,7,1;1,7,1;2,7,1;3,7,1;4,7,1" data-karol="0,0,S" aria-label="Ziel: Am ganzen Rand der Welt liegt eine Reihe Ziegel. Innen ist ein leeres Becken von 3 mal 6 Feldern. Karol steht hinten links auf der Mauer."></svg><figcaption>Ziel</figcaption></figure>
+      </div>
+      <div class="karolcheck"><span class="ic">✓</span><div><strong>Links ist die Aufgabe schon geladen – mit zwei Welten:</strong> 5 × 8 und 8 × 6. Dein Programm muss in <strong>beiden</strong> funktionieren. Robot Karol prüft das automatisch und meldet am Ende <em>„Gut gemacht!“</em>.</div></div>
+      <ul class="steps">
+        <li><input type="checkbox" id="u2b" data-key="u2b"><span><label for="u2b">Plane mit dem Struktogramm unten. Du brauchst eine Wiederholung <strong>in</strong> einer Wiederholung.</label></span></li>
+        <li><input type="checkbox" id="u2c" data-key="u2c"><span><label for="u2c">Schreibe das Programm links in Robot Karol und klicke auf <span class="ui">▶ Start</span>. Karol baut nacheinander in beiden Welten.</label></span></li>
+        <li><input type="checkbox" id="u2d" data-key="u2d"><span><label for="u2d">Robot Karol zeigt <strong>„Gut gemacht!“</strong> – beide Welten haben ein grünes Häkchen.</label></span></li>
+        <li><input type="checkbox" id="u2e" data-key="u2e"><span><label for="u2e">Klicke rechts unten auf <span class="ui">Struktogramm</span> und vergleiche mit deiner Planung.</label></span></li>
+        <li><input type="checkbox" id="u2f" data-key="u2f"><span><label for="u2f">Speichere dein Programm: im Fenster „Gut gemacht!“ auf <span class="ui">Programmcode speichern</span>. Benenne die Datei in <em>Schwimmbad_DeinName.txt</em> um.</label></span></li>
+        <li><input type="checkbox" id="u2g" data-key="u2g"><span><label for="u2g">Übertrage Struktogramm und Code in dein Heft.</label></span></li>
+      </ul>
+      <h3>Struktogramm</h3>
+      <div class="q">
+        <div class="sg" aria-label="Struktogramm Schwimmbad zum Ausfüllen">
+          <div class="loop"><div class="h">wiederhole <input type="text" data-key="b1" data-answer="4" aria-label="Anzahl der Wiederholungen" style="width:50px" autocomplete="off"> mal</div>
+            <div class="body">
+              <div class="loop"><div class="h">wiederhole solange <input type="text" data-key="b2" data-answer="NichtIstWand" aria-label="Bedingung" autocomplete="off" spellcheck="false"></div>
+                <div class="body">
+                  <div class="s"><input type="text" data-key="b3" data-answer="Hinlegen" aria-label="erste Anweisung in der inneren Wiederholung" autocomplete="off" spellcheck="false"></div>
+                  <div class="s"><input type="text" data-key="b4" data-answer="Schritt" aria-label="zweite Anweisung in der inneren Wiederholung" autocomplete="off" spellcheck="false"></div>
+                </div></div>
+              <div class="s"><input type="text" data-key="b5" data-answer="LinksDrehen" aria-label="Anweisung nach der inneren Wiederholung" autocomplete="off" spellcheck="false"></div>
+            </div></div>
+        </div><br>
+        <button class="check" type="button">Struktogramm prüfen</button><span class="fb" aria-live="polite"></span>
+      </div>
+      <details class="tip"><summary>Nur eine Welt klappt?</summary><div>Wenn dein Programm in der ersten Welt funktioniert, in der zweiten aber nicht, hast du wahrscheinlich Schritte <strong>abgezählt</strong> (z. B. <code class="k">wiederhole 7 mal</code>). Die zweite Welt ist anders groß. Mit <code class="k">wiederhole solange NichtIstWand</code> passt sich Karol jeder Größe an.</div></details>
+      <details class="tip"><summary>Tipp 1: Eine Seite bauen</summary><div>Überlege zuerst nur für <strong>eine</strong> Seite: Karol legt einen Ziegel vor sich hin und steigt darauf. Das wiederholt er, <strong>solange</strong> keine Wand vor ihm ist.</div></details>
+      <details class="tip"><summary>Tipp 2: Die Reihenfolge zählt</summary><div>Probiere beide Reihenfolgen aus: erst <code class="k">Hinlegen</code>, dann <code class="k">Schritt</code> – und umgekehrt. Bei welcher steht Karol auf der Mauer, bei welcher daneben?</div></details>
+      <details class="tip"><summary>Tipp 3: Um die Ecke</summary><div>Nach jeder Seite steht Karol an der Wand und muss sich drehen. Starte das Programm und beobachte, in welche Richtung er nach der ersten Seite weiter muss – nach links oder nach rechts? Und wie viele Seiten hat das Becken?</div></details>
+      <details class="tip"><summary>Für Schnelle</summary><div>Ändere dein Programm so, dass die Mauer <strong>zwei</strong> Ziegel hoch wird. Achtung: Karol kann nur einen Ziegel hoch steigen! Findest du trotzdem eine Lösung? Probiere es in der <a href="https://karol.arrrg.de/spielwiese#CODE" target="karol" rel="noopener">Spielwiese</a> aus. (Tipp: Was passiert, wenn Karol einfach noch eine Runde läuft?)</div></details>
+    
+    <div class="pager"><a class="prev" href="7-bis-zur-wand.html">← Bis zur Wand</a><a href="9-weitere-aufgaben.html">Weiter: Weitere Aufgaben →</a></div>
+  </div></aside>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
